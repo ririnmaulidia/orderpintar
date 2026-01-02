@@ -1,0 +1,68 @@
+name: orderpintar
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Bahasa Indonesia
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management & DI
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+  
+  # Navigation
+  go_router: ^14.0.0
+  
+  # Utils
+  fpdart: ^1.1.0
+  logger: ^2.0.0
+  intl: ^0.20.0 
+  
+  # Database
+  drift: ^2.16.0
+  sqlite3_flutter_libs: ^0.5.20 
+  path_provider: ^2.1.2
+  path: ^1.9.0
+  
+  # Data Class
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+  
+  # Fitur Tambahan
+  share_plus: ^12.0.1
+  url_launcher: ^6.3.2
+  shared_preferences: ^2.5.4
+  in_app_purchase: ^3.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # Code Generators
+  build_runner: ^2.4.8
+  riverpod_generator: ^2.4.0
+  drift_dev: ^2.16.0
+  freezed: ^2.4.7
+  json_serializable: ^6.7.1
+  
+  # ✅ (BARU) Paket Pembuat Icon
+  flutter_launcher_icons: ^0.13.1
+
+# --- BAGIAN WAJIB UNTUK GAMBAR/ICON BAWAAN FLUTTER ---
+flutter:
+  uses-material-design: true
+
+# ✅ (BARU) KONFIGURASI LOGO APLIKASI
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/logo.png"
+  min_sdk_android: 21
